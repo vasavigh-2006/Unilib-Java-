@@ -40,7 +40,7 @@ A clean, modern University Library Management System built with **React**, **Spr
 - **Frontend:** React.js, Tailwind CSS
 - **Backend:** Java 17, Spring Boot 3, Spring Data JPA, Hibernate
 - **Database:** MySQL 8.0
-- **Deployment:** Vercel (Frontend), Railway (Backend & Cloud Database)
+- **Deployment:** Vercel (Frontend), Render and TiDB (Backend & Cloud Database)
 
 ---
 
